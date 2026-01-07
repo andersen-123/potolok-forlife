@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=PotolokForLife
+Comment=Коммерческие предложения
+Exec=potolok_forlife
+Icon=potolokforlife
+Categories=Office;
+Terminal=false
